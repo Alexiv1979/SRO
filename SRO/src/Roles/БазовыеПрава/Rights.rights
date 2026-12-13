@@ -674,7 +674,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Configuration.Конфнигурация</name>
+		<name>Configuration.Конфигурация</name>
 		<right>
 			<name>MainWindowModeNormal</name>
 			<value>true</value>
