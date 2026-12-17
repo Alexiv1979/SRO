@@ -697,7 +697,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Configuration.Конфигурация</name>
+		<name>Configuration.СРО</name>
 		<right>
 			<name>Administration</name>
 			<value>false</value>

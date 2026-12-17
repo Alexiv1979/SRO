@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="926d14f0-80da-4d0d-8736-ab06bdeefe65">
-  <name>Конфигурация</name>
+  <name>СРО</name>
   <synonym>
     <key>ru</key>
     <value>Отчетность СРО</value>
@@ -1309,8 +1309,7 @@
   <commonModules>CommonModule.СклонениеПредставленийОбъектовКлиентСервер</commonModules>
   <commonModules>CommonModule.СРО_ЗагрузкаОтчетности</commonModules>
   <commonModules>CommonModule.СРО_ОбщегоНазначенияСервер</commonModules>
-  <commonModules>CommonModule.СРО_ПроверкаДанных</commonModules>
-  <commonModules>CommonModule.СРО_РаботаСДаннымиОбъекта</commonModules>
+  <commonModules>CommonModule.СРО_РаботаСДаннымиПроверка</commonModules>
   <commonModules>CommonModule.СРО_РаботаСЭлектроннойПочтой</commonModules>
   <commonModules>CommonModule.СРО_ФормированиеИОтправкаОтчетов</commonModules>
   <commonModules>CommonModule.СтандартныеПодсистемыБезопасныйРежим</commonModules>
