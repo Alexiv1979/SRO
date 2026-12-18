@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3a909632-9c8e-4e83-8982-825d8dbd39f3">
+  <name>СРО_ЗагрузкаДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>СРО загрузка данных</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>
