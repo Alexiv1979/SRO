@@ -73,7 +73,7 @@
       <value>Вид отчета</value>
     </synonym>
     <type>
-      <types>EnumRef.ВидыОтчетов</types>
+      <types>EnumRef.СРО_ВидыОтчетов</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
