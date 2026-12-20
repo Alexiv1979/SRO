@@ -51,6 +51,7 @@
   <subsystems>Subsystem.ПодключаемыеОтчетыИОбработки</subsystems>
   <subsystems>Subsystem.СтандартныеПодсистемы</subsystems>
   <subsystems>Subsystem.СРО</subsystems>
+  <subsystems>Subsystem.СРО_НовыеОбъекты</subsystems>
   <styleItems>StyleItem.ГиперссылкаЦвет</styleItems>
   <styleItems>StyleItem.ЗаголовокДелаЦвет</styleItems>
   <styleItems>StyleItem.ГруппаВариантовОтчетовЦвет</styleItems>
@@ -1665,7 +1666,7 @@
   <enums>Enum.ФорматыХраненияОдностраничныхФайлов</enums>
   <enums>Enum.ЦветаЗаметок</enums>
   <enums>Enum.ЦветностиИзображения</enums>
-  <enums>Enum.ВидыОтчетов</enums>
+  <enums>Enum.СРО_ВидыОтчетов</enums>
   <enums>Enum.ВидыБанковскихСчетов</enums>
   <enums>Enum.ОснованияНаправления</enums>
   <enums>Enum.ВидыФормОтчетности</enums>
