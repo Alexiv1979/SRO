@@ -3,7 +3,7 @@
   <name>СРО_РаботаСДанными</name>
   <synonym>
     <key>ru</key>
-    <value>СРО работа с данными</value>
+    <value>Работа с данными (СРО)</value>
   </synonym>
   <server>true</server>
 </mdclass:CommonModule>

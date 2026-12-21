@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6f82077f-3d3c-4110-9cf4-4606e048958b">
+  <name>СРО_ОтправкаРезультатовПроверки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отправка результатов проверки (СРО)</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

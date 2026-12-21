@@ -3,7 +3,7 @@
   <name>СРО_ЗагрузкаОтчетности</name>
   <synonym>
     <key>ru</key>
-    <value>СРО загрузка отчетности</value>
+    <value>Загрузка отчетности (СРО)</value>
   </synonym>
   <server>true</server>
 </mdclass:CommonModule>
