@@ -1311,7 +1311,11 @@
   <commonModules>CommonModule.СРО_ЗагрузкаДанных</commonModules>
   <commonModules>CommonModule.СРО_ЗагрузкаОтчетности</commonModules>
   <commonModules>CommonModule.СРО_ОбщегоНазначенияСервер</commonModules>
+  <commonModules>CommonModule.СРО_ОтправкаРезультатовПроверки</commonModules>
+  <commonModules>CommonModule.СРО_Проверка_ОД_2_16_3_3</commonModules>
+  <commonModules>CommonModule.СРО_Проверка_ОД_2_16_3_3_НовыеКоды</commonModules>
   <commonModules>CommonModule.СРО_Проверка_ОД_2_16_4</commonModules>
+  <commonModules>CommonModule.СРО_ПроверкаОтчетности</commonModules>
   <commonModules>CommonModule.СРО_РаботаСДанными</commonModules>
   <commonModules>CommonModule.СРО_РаботаСЭлектроннойПочтой</commonModules>
   <commonModules>CommonModule.СРО_ФормированиеИОтправкаОтчетов</commonModules>
