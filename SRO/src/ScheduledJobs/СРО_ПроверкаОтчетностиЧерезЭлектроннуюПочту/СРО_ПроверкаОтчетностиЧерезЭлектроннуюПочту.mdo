@@ -5,7 +5,7 @@
     <key>ru</key>
     <value>Проверка отчетности через электронную почту (СРО)</value>
   </synonym>
-  <methodName>CommonModule.СРО_ЗагрузкаОтчетности.СРО_ПроверкаОтчетностиЧерезЭлектроннуюПочту</methodName>
+  <methodName>CommonModule.СРО_ПроверкаОтчетности.ПроверкаОтчетностиЧерезЭлектроннуюПочту</methodName>
   <description>Проверка отчетности через электронную почту (СРО)</description>
   <use>true</use>
   <predefined>true</predefined>

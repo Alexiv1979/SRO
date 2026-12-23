@@ -5,7 +5,7 @@
     <key>ru</key>
     <value>СРО проверка файла с личного кабинета</value>
   </synonym>
-  <methodName>CommonModule.СРО_ЗагрузкаОтчетности.СРО_ПроверкаФайлаСЛичногоКабинета</methodName>
+  <methodName>CommonModule.СРО_ПроверкаОтчетности.ПроверкаФайлаСЛичногоКабинета</methodName>
   <use>true</use>
   <predefined>true</predefined>
   <restartCountOnFailure>3</restartCountOnFailure>
