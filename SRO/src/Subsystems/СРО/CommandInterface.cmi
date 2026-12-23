@@ -38,7 +38,7 @@
       </visible>
     </visibilityFragments>
     <visibilityFragments>
-      <command>InformationRegister.СРО_ОтправленныееПочтовыеСообщенияОПроверках.StandardCommand.OpenList</command>
+      <command>InformationRegister.СРО_ОтправленныеПочтовыеСообщенияОПроверках.StandardCommand.OpenList</command>
       <visible>
         <common>true</common>
       </visible>
@@ -74,7 +74,7 @@
     <placementFragments>
       <group>NavigationPanelSeeAlso</group>
       <commands>InformationRegister.СРО_ЗагруженныеПочтовыеСообщения.StandardCommand.OpenList</commands>
-      <commands>InformationRegister.СРО_ОтправленныееПочтовыеСообщенияОПроверках.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.СРО_ОтправленныеПочтовыеСообщенияОПроверках.StandardCommand.OpenList</commands>
       <commands>InformationRegister.СРО_СформированныеПакеты.StandardCommand.OpenList</commands>
       <commands>InformationRegister.СРО_ОтветственныеЛицаКПК.StandardCommand.OpenList</commands>
     </placementFragments>
@@ -91,7 +91,7 @@
     <orderFragments>
       <group>NavigationPanelSeeAlso</group>
       <commands>InformationRegister.СРО_ЗагруженныеПочтовыеСообщения.StandardCommand.OpenList</commands>
-      <commands>InformationRegister.СРО_ОтправленныееПочтовыеСообщенияОПроверках.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.СРО_ОтправленныеПочтовыеСообщенияОПроверках.StandardCommand.OpenList</commands>
       <commands>InformationRegister.СРО_СформированныеПакеты.StandardCommand.OpenList</commands>
       <commands>InformationRegister.СРО_ОтветственныеЛицаКПК.StandardCommand.OpenList</commands>
     </orderFragments>

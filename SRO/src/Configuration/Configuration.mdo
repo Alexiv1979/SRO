@@ -1312,9 +1312,11 @@
   <commonModules>CommonModule.СРО_ЗагрузкаОтчетности</commonModules>
   <commonModules>CommonModule.СРО_ОбщегоНазначенияСервер</commonModules>
   <commonModules>CommonModule.СРО_ОтправкаРезультатовПроверки</commonModules>
-  <commonModules>CommonModule.СРО_Проверка_ОД_2_16_3_3</commonModules>
-  <commonModules>CommonModule.СРО_Проверка_ОД_2_16_3_3_НовыеКоды</commonModules>
-  <commonModules>CommonModule.СРО_Проверка_ОД_2_16_4</commonModules>
+  <commonModules>CommonModule.СРО_ОтчетностьКПК</commonModules>
+  <commonModules>CommonModule.СРО_ОтчетностьКПК_21633</commonModules>
+  <commonModules>CommonModule.СРО_ОтчетностьКПК_21633_НовыеКоды</commonModules>
+  <commonModules>CommonModule.СРО_ОтчетностьКПК_2164</commonModules>
+  <commonModules>CommonModule.СРО_Проверка_ОтчетовОДвиженияхДС</commonModules>
   <commonModules>CommonModule.СРО_ПроверкаОтчетности</commonModules>
   <commonModules>CommonModule.СРО_РаботаСДанными</commonModules>
   <commonModules>CommonModule.СРО_РаботаСЭлектроннойПочтой</commonModules>
@@ -1780,7 +1782,7 @@
   <informationRegisters>InformationRegister.СРО_КомандыДляРассылки</informationRegisters>
   <informationRegisters>InformationRegister.СРО_КодыВысылаемыхОтчетовПольхователям</informationRegisters>
   <informationRegisters>InformationRegister.СРО_ПоказателиДокумента</informationRegisters>
-  <informationRegisters>InformationRegister.СРО_ОтправленныееПочтовыеСообщенияОПроверках</informationRegisters>
+  <informationRegisters>InformationRegister.СРО_ОтправленныеПочтовыеСообщенияОПроверках</informationRegisters>
   <informationRegisters>InformationRegister.СРО_ДокументыСРО</informationRegisters>
   <accumulationRegisters>AccumulationRegister.СРО_ПоказателиДокументовОтчетности</accumulationRegisters>
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения</chartsOfCharacteristicTypes>
