@@ -1,0 +1,6 @@
+{
+	"url": "http://localhost/SRO/odata/standard.odata",
+	"user": "UserOdata",
+	"password": "Odata321",
+	"format": "json"
+}
