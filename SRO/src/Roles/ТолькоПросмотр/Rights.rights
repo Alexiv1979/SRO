@@ -2519,7 +2519,7 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СРО_ОтправленныееПочтовыеСообщенияОПроверках</name>
+		<name>InformationRegister.СРО_ОтправленныеПочтовыеСообщенияОПроверках</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>

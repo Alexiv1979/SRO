@@ -31,7 +31,7 @@
   <content>Report.СРО_СводныйОтчетПоКПК</content>
   <content>AccumulationRegister.СРО_ПоказателиДокументовОтчетности</content>
   <content>Report.СРО_ОтчетРезюме</content>
-  <content>InformationRegister.СРО_ОтправленныееПочтовыеСообщенияОПроверках</content>
+  <content>InformationRegister.СРО_ОтправленныеПочтовыеСообщенияОПроверках</content>
   <content>DataProcessor.КонсольЗапросовУФ</content>
   <content>Document.ОтчетОбОперацияхСДС</content>
   <subsystems>Настройки</subsystems>
