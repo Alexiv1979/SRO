@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e12a4785-dd5c-48eb-b4d1-b647635ce9df">
-  <name>СРО_Проверка_ОД_2_16_3_3</name>
+  <name>СРО_ОтчетностьКПК_21633</name>
   <synonym>
     <key>ru</key>
-    <value>Проверка ОД  2.16.3.3 (СРО)</value>
+    <value>Отчетность КПК  2.16.3.3 (СРО)</value>
   </synonym>
   <server>true</server>
 </mdclass:CommonModule>
