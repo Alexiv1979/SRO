@@ -1296,8 +1296,8 @@
   <commonModules>CommonModule.РаботаСФайламиСлужебный</commonModules>
   <commonModules>CommonModule.РаботаСФайламиСлужебныйВызовСервера</commonModules>
   <commonModules>CommonModule.РаботаСФайламиСлужебныйКлиент</commonModules>
-  <commonModules>CommonModule.РаботаСФайламиСлужебныйКлиентПовтИсп</commonModules>
   <commonModules>CommonModule.РаботаСФайламиСлужебныйКлиентСервер</commonModules>
+  <commonModules>CommonModule.РаботаСФайламиСлужебныйКлиентПовтИсп</commonModules>
   <commonModules>CommonModule.РаботаСФайламиСлужебныйПовтИсп</commonModules>
   <commonModules>CommonModule.РегламентированныеДанныеКлиентСервер</commonModules>
   <commonModules>CommonModule.РегламентныеЗаданияКлиент</commonModules>
